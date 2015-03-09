@@ -1,2 +1,2 @@
 Welcome to the myosmcconfig wiki!
-[[Wiki Page Name]]
+[[Mount-the-new-disk]]
